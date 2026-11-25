@@ -25,7 +25,7 @@ namespace database_system_connector::models::records {
     void tag_invoke(
         boost::json::value_from_tag,
         boost::json::value& json_value,
-        const BoardSide& board_side
+        const BoardSide board_side
     );
 
     BoardSide tag_invoke(

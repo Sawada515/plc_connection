@@ -1,6 +1,7 @@
 add_library(database_connector_system
     src/database_system_connector/models/request.cpp
     src/database_system_connector/models/response.cpp
+    src/database_system_connector/models/records/image.cpp
 )
 
 target_include_directories(database_connector_system
