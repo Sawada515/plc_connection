@@ -13,6 +13,7 @@
 #include <boost/json.hpp>
 
 #include <optional>
+#include <string>
 
 namespace database_system_connector::models::records {
     enum class StoreStatus : int {
